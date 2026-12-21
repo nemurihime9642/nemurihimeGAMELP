@@ -149,21 +149,20 @@
       </section>
     </div>
 
-    <!-- ===== 追加：日常の写真（ギャラリー） =====
-         写真は assets/images/gallery/ に入れて、
-         <div class="photo-img">写真 1</div> を
+    <!-- ===== 追加：日常の写真（入口） =====
+         ここでは写真を3枚だけ重ねて見せて、
+         クリックすると「写真一覧ページ（gallery.html）」へ移動します。
+         ここの写真を変えるときは、<div class="photo-img">写真 1</div> を
          <img src="assets/images/gallery/ファイル名.jpg" alt="写真の説明"> に置きかえる。 -->
     <section id="gallery" class="section">
       <h2 class="sec-title">♛ Daily Gallery</h2>
       <p class="sec-lead">眠り姫のにちじょう…ちょっとだけ見せてあげる♡</p>
-      <ul class="gallery">
-        <li class="photo"><div class="photo-img">写真 1</div><p>ひとこと</p></li>
-        <li class="photo"><div class="photo-img">写真 2</div><p>ひとこと</p></li>
-        <li class="photo"><div class="photo-img">写真 3</div><p>ひとこと</p></li>
-        <li class="photo"><div class="photo-img">写真 4</div><p>ひとこと</p></li>
-        <li class="photo"><div class="photo-img">写真 5</div><p>ひとこと</p></li>
-        <li class="photo"><div class="photo-img">写真 6</div><p>ひとこと</p></li>
-      </ul>
+      <a class="photo-stack" href="gallery.html">
+        <span class="photo"><span class="photo-img">写真 1</span></span>
+        <span class="photo"><span class="photo-img">写真 2</span></span>
+        <span class="photo"><span class="photo-img">写真 3</span></span>
+        <span class="btn stack-btn">写真一覧を見る »</span>
+      </a>
     </section>
 
     <!-- 締めのひとこと＋座っている眠り姫 -->

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- ===== ページの基本情報 ===== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>写真一覧 | 眠り姫 Nemuri Hime</title>
+  <meta name="claude:search" content="ゲーム実況・雑談配信者「眠り姫」の日常写真の一覧ページ。ポラロイド風の写真が並び、タップすると大きく表示されます。">
+  <meta name="description" content="ゲームも、雑談も、一緒に楽しもう…？ 眠り姫の公式サイトです。">
+
+  <!-- フォント（Googleフォント）
+       Zen Maru Gothic … 日本語の本文用（やわらかい丸ゴシック）
+       Great Vibes     … 英字の筆記体（「Profile」「Schedule」などの見出し用）
+       Kaisei Decol    … ロゴ「眠り姫」用（上品で少し飾りのある明朝）
+       Yomogi          … 手書き風（キャッチコピー・吹き出し用） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Kaisei+Decol:wght@700&family=Yomogi&family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- 見た目（デザイン）を書いたファイルを読み込む -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="index.html#home" class="nav-link">♛ Home</a>
+      <a href="index.html#profile" class="nav-link">Profile</a>
+      <a href="index.html#games" class="nav-link">Games</a>
+      <a href="index.html#movie" class="nav-link">Movie</a>
+      <a href="index.html#schedule" class="nav-link">Schedule</a>
+      <a href="index.html#gallery" class="nav-link is-active">Gallery</a>
+      <!-- ▼ Instagram のURL（下のSNSリンクと同じものを入れる） -->
+      <a href="https://www.instagram.com/r_ohime/" class="nav-link" target="_blank" rel="noopener">Instagram</a>
+      <a href="index.html#links" class="nav-link">Support</a>
+    </nav>
+  </header>
+
+  <main class="section">
+    <a class="page-back" href="index.html#gallery">« トップにもどる</a>
+    <h1 class="sec-title">♛ Daily Gallery</h1>
+    <p class="sec-lead">眠り姫のにちじょう♡ 写真をタップすると大きく見られるよ</p>
+
+    <!-- ===== 写真一覧 =====
+         写真を増やすときは <li class="photo"> 〜 </li> をまるごとコピーして下に貼る。
+         <span class="photo-img">写真 1</span> を
+         <img src="assets/images/gallery/ファイル名.jpg" alt="写真の説明"> に置きかえる。
+         <p>ひとこと</p> の中に、写真に付けたいコメントを書く。 -->
+    <ul class="gallery">
+        <li class="photo">
+          <button type="button"><span class="photo-img">写真 1</span></button>
+          <p>ひとこと</p>
+        </li>
+        <li class="photo">
+          <button type="button"><span class="photo-img">写真 2</span></button>
+          <p>ひとこと</p>
+        </li>
+        <li class="photo">
+          <button type="button"><span class="photo-img">写真 3</span></button>
+          <p>ひとこと</p>
+        </li>
+        <li class="photo">
+          <button type="button"><span class="photo-img">写真 4</span></button>
+          <p>ひとこと</p>
+        </li>
+        <li class="photo">
+          <button type="button"><span class="photo-img">写真 5</span></button>
+          <p>ひとこと</p>
+        </li>
+        <li class="photo">
+          <button type="button"><span class="photo-img">写真 6</span></button>
+          <p>ひとこと</p>
+        </li>
+        <li class="photo">
+          <button type="button"><span class="photo-img">写真 7</span></button>
+          <p>ひとこと</p>
+        </li>
+        <li class="photo">
+          <button type="button"><span class="photo-img">写真 8</span></button>
+          <p>ひとこと</p>
+        </li>
+        <li class="photo">
+          <button type="button"><span class="photo-img">写真 9</span></button>
+          <p>ひとこと</p>
+        </li>
+    </ul>
+  </main>
+
+  <!-- 写真を大きく見る画面（ふだんは隠れていて、写真を押すと開く） -->
+  <dialog class="viewer" id="viewer">
+    <button class="viewer-close" type="button" aria-label="閉じる">×</button>
+    <div id="viewer-body"></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <p class="sns-message">フォローしてくれると めっちゃ嬉しい…♡</p>
+
+    <!-- ===== SNSリンク =====
+         href="〜" の中にURLを入れると、押したときにそのページが開きます。
+         target="_blank" … 新しいタブで開く
+         rel="noopener"  … 安全のためのおまじない -->
+    <ul class="sns-list">
+      <li>
+        <!-- ▼ YouTube のURL -->
+        <a class="sns-btn sns-youtube" href="https://www.youtube.com/@Cassis_ry" target="_blank" rel="noopener" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.9 3.1-5.9 3.1z"/></svg>
+        </a>
+      </li>
+      <li>
+        <!-- ▼ Instagram のURL -->
+        <a class="sns-btn sns-instagram" href="https://www.instagram.com/r_ohime/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2.5c-2.6 0-2.9 0-3.9.1-3.5.2-5.4 2-5.6 5.6-.1 1-.1 1.3-.1 3.9s0 2.9.1 3.9c.2 3.5 2 5.4 5.6 5.6 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.5-.2 5.4-2 5.6-5.6.1-1 .1-1.3.1-3.9s0-2.9-.1-3.9c-.2-3.5-2-5.4-5.6-5.6-1-.1-1.3-.1-3.9-.1zm0 1.7c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.3 3.9 3.9.1 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.6-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.3-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8C4.4 5.6 5.6 4.4 8.2 4.3c1-.1 1.3-.1 3.8-.1z"/></svg>
+        </a>
+      </li>
+      <li>
+        <!-- ▼ X（旧Twitter）のURL -->
+        <a class="sns-btn sns-x" href="https://x.com/rize96neko" target="_blank" rel="noopener" aria-label="X">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.9 2.3h7l4.8 6.4 5.5-6.4zm-1.2 17.9h1.9L7.1 4.2H5.1L17 20.2z"/></svg>
+        </a>
+      </li>
+    </ul>
+  </footer>
+
+  <!-- ===== 写真を押したら大きく表示する仕組み ===== -->
+  <script>
+    const viewer = document.getElementById("viewer");
+    const viewerBody = document.getElementById("viewer-body");
+
+    // 一覧の写真を押したとき：その写真をコピーして、大きい画面に入れて開く
+    document.querySelectorAll(".gallery .photo button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        viewerBody.innerHTML = "";
+        viewerBody.append(btn.firstElementChild.cloneNode(true));
+        viewerBody.append(btn.nextElementSibling.cloneNode(true));
+        viewer.showModal();
+      });
+    });
+
+    // ×ボタン、または写真の外側を押したら閉じる
+    viewer.querySelector(".viewer-close").addEventListener("click", () => viewer.close());
+    viewer.addEventListener("click", (e) => { if (e.target === viewer) viewer.close(); });
+  </script>
+
+</body>
+</html>

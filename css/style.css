@@ -473,6 +473,7 @@ a {
 
 .photo-img,
 .photo img {
+  object-position: center 30%;  /* 縦長の写真は、顔のある上のほうを見せる */
   display: grid;
   place-items: center;
   width: 100%;
@@ -557,7 +558,7 @@ a {
 }
 .viewer::backdrop { background: rgba(13, 6, 20, 0.85); }
 .viewer .photo-img,
-.viewer img { width: 100%; max-height: 75vh; aspect-ratio: auto; height: auto; min-height: 40vh; object-fit: contain; }
+.viewer img { object-position: center; width: 100%; max-height: 75vh; aspect-ratio: auto; height: auto; min-height: 40vh; object-fit: contain; }
 .viewer p { font-family: var(--font-hand); text-align: center; padding: 6px 0; }
 .viewer-close {
   position: absolute;

@@ -2,6 +2,9 @@
 
 困ったら、このページを見ればOK！
 
+**公開中のサイト：** https://nemurihime9642.github.io/nemurihimegamelp/
+（GitHub Pages・無料。直したものは数分で自動的に反映されます）
+
 ---
 
 ## いちばんかんたん：Claudeに頼む

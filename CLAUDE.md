@@ -8,6 +8,10 @@
 - 写真を追加するときは WebP に変換し、EXIF（位置情報など）を消してから `assets/images/gallery/` に入れる。
 - ひとことコメントは、眠り姫らしい少しツンデレな口調（「♡」「…」多め）。
 
+## 公開
+- GitHub Pages（main ブランチの / から配信）：https://nemurihime9642.github.io/nemurihimegamelp/
+- main に push すると数分で反映される。リポジトリは公開設定。
+
 ## 構成
 - `index.html`：トップ（ヒーロー / Profile / Favorite Games / リンクカード / Schedule / Movie & Clips / Daily Gallery の入口 / フッターSNS）
 - `gallery.html`：写真一覧。写真を押すと `<dialog>` で拡大表示。
@@ -17,5 +21,4 @@
 ## 未決定
 - GAME SUPPORT のリンク先（今は Instagram）
 - ゲームカードの画像（今はゲーム名のネオン文字。公式画像ではなく本人のスクショを使う）
-- 公開方法（GitHub Pages か Cloudflare Pages）
 - LINE は使わない（ボタン削除済み）

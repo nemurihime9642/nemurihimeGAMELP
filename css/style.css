@@ -122,3 +122,48 @@ a {
     font-size: 13px;
   }
 }
+
+/* ---------- 6. SNSアイコン（フッター） ---------- */
+.sns-message {
+  text-align: center;
+  font-weight: 700;
+  color: var(--color-neon-soft);
+  text-shadow: var(--glow);
+  margin-bottom: 20px;
+}
+
+.sns-list {
+  list-style: none;        /* 箇条書きの「・」を消す */
+  display: flex;           /* アイコンを横並びに */
+  justify-content: center;
+  gap: 20px;
+}
+
+.sns-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  box-shadow: 0 0 10px rgba(232, 76, 255, 0.6);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.sns-btn svg {
+  width: 36px;
+  height: 36px;
+  fill: #fff;              /* アイコンの色は白 */
+}
+
+/* マウスを乗せると少し浮いて、強く光る */
+.sns-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--glow);
+}
+
+/* それぞれのSNSの色 */
+.sns-youtube   { background: #ff0033; }
+.sns-instagram { background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5); }
+.sns-x         { background: #000; border: 1px solid #444; }
+.sns-line      { background: #06c755; }

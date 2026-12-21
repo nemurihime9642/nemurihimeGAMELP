@@ -1,0 +1,124 @@
+/* =========================================================
+   眠り姫 LP スタイルシート
+   ========================================================= */
+
+/* ---------- 1. 色・フォントの「変数」 ----------
+   ここで決めた色をサイト全体で使い回します。
+   色を変えたいときは、ここを書き換えるだけでOK！ */
+:root {
+  --color-bg:        #0d0614;  /* 背景：ほぼ黒の紫 */
+  --color-neon:      #e84cff;  /* ネオンピンク紫（枠線・光） */
+  --color-neon-soft: #f6b8ff;  /* やわらかいピンク（見出し文字） */
+  --color-text:      #ffffff;  /* 本文の文字色 */
+  --color-panel:     rgba(20, 6, 30, 0.75); /* 枠の中の半透明の黒 */
+
+  --font-ja:     "Zen Maru Gothic", sans-serif;
+  --font-script: "Great Vibes", cursive;
+
+  /* ネオンっぽい光（何度も使うので変数に） */
+  --glow: 0 0 6px var(--color-neon), 0 0 18px var(--color-neon);
+}
+
+/* ---------- 2. 全体の基本設定 ---------- */
+* {
+  box-sizing: border-box; /* 幅の計算を分かりやすくするおまじない */
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth; /* メニューを押したときにスーッと移動 */
+}
+
+body {
+  font-family: var(--font-ja);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  line-height: 1.8;
+
+  /* 仮の背景：デザイン画像を暗くして敷いておく
+     （仕上げの段階で、文字なしの背景画像に差し替える予定） */
+  background-image:
+    linear-gradient(rgba(13, 6, 20, 0.85), rgba(13, 6, 20, 0.85)),
+    url("../assets/images/design-reference.webp");
+  background-size: cover;
+  background-position: center top;
+  background-attachment: fixed; /* スクロールしても背景は固定 */
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- 3. ヘッダー（上のメニュー） ---------- */
+.site-header {
+  position: sticky; /* スクロールしても画面の上にくっつく */
+  top: 0;
+  z-index: 100;
+  padding: 12px 16px;
+}
+
+.nav {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;            /* メニューを横並びにする */
+  justify-content: center;
+  flex-wrap: wrap;          /* 画面が狭いときは折り返す */
+  gap: 8px 32px;
+  padding: 10px 24px;
+  background: var(--color-panel);
+  border: 1px solid rgba(232, 76, 255, 0.4);
+  border-radius: 999px;     /* 角を丸く */
+  backdrop-filter: blur(6px); /* 後ろをぼかす（すりガラス風） */
+}
+
+.nav-link {
+  font-weight: 700;
+  font-size: 15px;
+  padding: 2px 4px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, text-shadow 0.2s;
+}
+
+/* マウスを乗せたとき・選択中のとき：ネオンに光る */
+.nav-link:hover,
+.nav-link.is-active {
+  color: var(--color-neon-soft);
+  text-shadow: var(--glow);
+  border-bottom-color: var(--color-neon);
+}
+
+/* ---------- 4. セクション共通 ---------- */
+.section {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 80px 16px;
+  scroll-margin-top: 80px; /* メニューで飛んだとき、ヘッダーに隠れないように */
+}
+
+/* 作成前の仮表示（完成したら消えていきます） */
+.placeholder {
+  text-align: center;
+  padding: 40px 16px;
+  border: 2px dashed rgba(232, 76, 255, 0.5);
+  border-radius: 16px;
+  color: var(--color-neon-soft);
+}
+
+.site-footer {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 40px 16px 80px;
+}
+
+/* ---------- 5. スマホ向けの調整 ---------- */
+@media (max-width: 600px) {
+  .nav {
+    gap: 4px 16px;
+    border-radius: 20px;
+  }
+  .nav-link {
+    font-size: 13px;
+  }
+}

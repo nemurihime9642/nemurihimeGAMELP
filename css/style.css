@@ -393,3 +393,102 @@ a {
   .ending img { width: 220px; }
   .section   { padding: 56px 16px; }
 }
+
+/* ---------- 14. よく遊ぶゲーム ---------- */
+.sec-lead {
+  font-family: var(--font-hand);
+  font-size: 18px;
+  margin: -8px 0 20px;
+}
+
+.games {
+  list-style: none;
+  display: grid;
+  /* 1枚の幅は最低200px。入るだけ横に並び、入らなければ次の行へ */
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.game {
+  padding: 14px 14px 18px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.game:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--glow);
+}
+
+/* 画像の場所（今は仮の枠。<img>に置きかえてもOK） */
+.game-img,
+.game img {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  background: rgba(232, 76, 255, 0.12);
+  border: 1px dashed rgba(232, 76, 255, 0.6);
+  color: var(--color-neon-soft);
+  font-size: 14px;
+}
+
+.game h3 { font-size: 18px; }
+.game p  { font-size: 14px; }
+
+/* ジャンルの小さなラベル */
+.game-tag {
+  display: inline-block;
+  margin: 4px 0 6px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: var(--color-neon);
+  color: #fff;
+  font-weight: 700;
+  font-size: 12px !important;
+}
+
+/* ---------- 15. 日常の写真（ギャラリー） ---------- */
+.gallery {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* ポラロイド写真風 */
+.photo {
+  background: #fff;
+  color: #3a1d4a;
+  padding: 10px 10px 6px;
+  border-radius: 4px;
+  box-shadow: 0 0 14px rgba(232, 76, 255, 0.6);
+  transition: transform 0.2s;
+}
+.photo:nth-child(odd)  { transform: rotate(-2deg); }
+.photo:nth-child(even) { transform: rotate(2deg); }
+.photo:hover           { transform: rotate(0) scale(1.04); }
+
+.photo-img,
+.photo img {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background: #e9d6f2;
+  color: #8a4fa8;
+  font-size: 14px;
+}
+
+.photo p {
+  font-family: var(--font-hand);
+  text-align: center;
+  font-size: 15px;
+  padding-top: 4px;
+}
+
+@media (max-width: 760px) {
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+}

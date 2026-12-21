@@ -405,7 +405,7 @@ a {
   list-style: none;
   display: grid;
   /* 1枚の幅は最低200px。入るだけ横に並び、入らなければ次の行へ */
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 20px;
 }
 
@@ -432,6 +432,15 @@ a {
   border: 1px dashed rgba(232, 76, 255, 0.6);
   color: var(--color-neon-soft);
   font-size: 14px;
+}
+
+/* 画像がまだないときは、ゲーム名をネオン文字で表示 */
+.game-img {
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-shadow: var(--glow);
 }
 
 .game h3 { font-size: 18px; }

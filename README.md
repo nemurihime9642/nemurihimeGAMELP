@@ -2,7 +2,7 @@
 
 困ったら、このページを見ればOK！
 
-**公開中のサイト：** https://nemurihime9642.github.io/nemurihimegamelp/
+**公開中のサイト：** https://nemurihime9642.github.io/nemurihimeGAMELP/
 （GitHub Pages・無料。直したものは数分で自動的に反映されます）
 
 ---

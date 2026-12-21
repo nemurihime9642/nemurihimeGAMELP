@@ -9,7 +9,7 @@
 - ひとことコメントは、眠り姫らしい少しツンデレな口調（「♡」「…」多め）。
 
 ## 公開
-- GitHub Pages（main ブランチの / から配信）：https://nemurihime9642.github.io/nemurihimegamelp/
+- GitHub Pages（main ブランチの / から配信）：https://nemurihime9642.github.io/nemurihimeGAMELP/
 - main に push すると数分で反映される。リポジトリは公開設定。
 
 ## 構成
